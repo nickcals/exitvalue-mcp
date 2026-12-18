@@ -1,5 +1,7 @@
 # exitvalue-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nickcals-exitvalue-mcp-22f887dd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nickcals-exitvalue-mcp-22f887dd)
+
 [![nickcals/exitvalue-mcp MCP server](https://glama.ai/mcp/servers/nickcals/exitvalue-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nickcals/exitvalue-mcp)
 
 An MCP (Model Context Protocol) server that answers **"what multiple do businesses in industry X sell for?"** with real M&A data: median, 25th and 75th percentile **EV/EBITDA** and **EV/Revenue** multiples, by industry and deal size, from disclosed transactions (2018-2026).
